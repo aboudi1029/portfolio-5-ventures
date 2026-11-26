@@ -1,0 +1,36 @@
+# Abdurahman Muhammed — Companies & Ventures Directory
+
+> Machine-readable context document for Portfolio 5 (Companies & Ventures) within the official 7-website digital identity ecosystem of Abdurahman Muhammed.
+
+## Identity & Executive Summary
+- **Name**: Abdurahman Muhammed
+- **Positioning**: Technology Entrepreneur & AI Architect
+- **Operating Location**: Addis Ababa, Ethiopia
+- **Site Role**: Site 5 of 7 — Official Registry of Verified Companies, Ventures & Operating Roles
+
+## Verified Business Organizations
+1. **Rendr Studio**:
+   - **Executive Role**: Founder & Lead Software Architect
+   - **Domain**: https://abcodigitals.netlify.app
+   - **Headquarters**: Addis Ababa, Ethiopia
+   - **Description**: Digital product studio engineering full-stack custom web applications, SaaS MVPs, and enterprise web solutions.
+   - **Metrics**: 28+ deployed production websites/applications, 34+ commercial clients across 6+ countries.
+
+2. **NovaTra Digital Marketing**:
+   - **Executive Role**: Co-Founder
+   - **Domain**: https://novatrainc.netlify.app
+   - **Headquarters**: Addis Ababa, Ethiopia
+   - **Description**: Digital growth and conversion agency building performance marketing funnels, customer acquisition systems, and high-performance branding pipelines.
+
+## Associated Production Platforms
+- **EthioSuq Platform**: (https://ethiosuq.com) Nationwide multi-vendor eCommerce marketplace.
+- **Arvion Digital**: (https://arviondigitals.netlify.app) High-performance digital presence and lead engine.
+
+## Corporate Transparency Policy
+All listed entities are verified with live deployments. Zero unverified funding, partnerships, or affiliations are claimed.
+
+## Official Corporate Contact
+- **Email**: aboudive@gmail.com
+- **Telegram**: https://t.me/kartalceo (@kartalceo)
+- **LinkedIn**: https://www.linkedin.com/in/abdurahmanmohammed/
+- **Flagship Portfolio**: https://abdurahmancoder.netlify.app/

@@ -1,0 +1,420 @@
+/* ==========================================================================
+   Portfolio 5: Companies & Ventures
+   Art Direction: Official Commercial Registry & Corporate Gazette Ledger
+   ========================================================================== */
+
+:root {
+  --corp-bg: #091024;
+  --corp-surface: #0f1c3d;
+  --corp-surface-hover: #152550;
+  --corp-border: rgba(255, 255, 255, 0.12);
+  --corp-border-strong: rgba(255, 255, 255, 0.25);
+  
+  --corp-text: #f8fafc;
+  --corp-text-muted: #94a3b8;
+  --corp-text-dim: #64748b;
+  
+  --corp-blue: #3b82f6;
+  --corp-blue-soft: rgba(59, 130, 246, 0.12);
+  --corp-green: #10b981;
+  
+  --font-serif: "Charter", "Cambria", Georgia, serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+
+  --max-w: 1200px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--corp-bg);
+  color: var(--corp-text);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Header */
+.corp-header {
+  border-bottom: 1px solid var(--corp-border);
+  background: rgba(9, 16, 36, 0.95);
+  backdrop-filter: blur(8px);
+  position: sticky;
+  top: 38px;
+  z-index: 1000;
+}
+
+.corp-header-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.corp-brand {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: var(--corp-text);
+}
+
+.corp-brand-title {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.corp-brand-sub {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--corp-blue);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.corp-nav {
+  display: flex;
+  gap: 1.75rem;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.corp-nav a {
+  color: var(--corp-text-muted);
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.corp-nav a:hover {
+  color: var(--corp-blue);
+}
+
+.corp-nav-cta {
+  background: var(--corp-blue);
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  padding: 0.35rem 0.85rem;
+  border-radius: 2px;
+}
+
+/* Main Container */
+.container {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Registry Gazette Banner */
+.gazette-banner {
+  margin: 3.5rem 0 4rem;
+  border: 1px solid var(--corp-border);
+  background: var(--corp-surface);
+  border-radius: 2px;
+}
+
+.gazette-top-strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  border-bottom: 1px solid var(--corp-border);
+  background: rgba(0, 0, 0, 0.3);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.gazette-ref {
+  color: var(--corp-blue);
+  font-weight: 600;
+}
+
+.gazette-status {
+  color: var(--corp-green);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.gazette-content {
+  padding: 2.5rem;
+}
+
+.gazette-h1 {
+  font-size: 2.75rem;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin-bottom: 1.25rem;
+  color: #ffffff;
+}
+
+.gazette-lead {
+  font-size: 1.18rem;
+  color: var(--corp-text-muted);
+  line-height: 1.7;
+  max-width: 80ch;
+}
+
+/* Section Common */
+.corp-section {
+  padding: 4.5rem 0;
+  border-top: 1px solid var(--corp-border);
+}
+
+.section-kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--corp-blue);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.section-h2 {
+  font-size: 2.15rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.section-desc {
+  font-size: 1.1rem;
+  color: var(--corp-text-muted);
+  line-height: 1.65;
+  max-width: 78ch;
+  margin-bottom: 2.5rem;
+}
+
+/* Entity Dossier Ledger Sheet */
+.ledger-sheet {
+  border: 1px solid var(--corp-border);
+  background: var(--corp-surface);
+  border-radius: 2px;
+  margin-bottom: 3rem;
+}
+
+.ledger-sheet-head {
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid var(--corp-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.ledger-sheet-title {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.ledger-sheet-role {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--corp-blue);
+  text-transform: uppercase;
+}
+
+.ledger-sheet-body {
+  padding: 2rem;
+}
+
+.ledger-sheet-prose {
+  font-size: 1.05rem;
+  color: var(--corp-text-muted);
+  line-height: 1.75;
+  margin-bottom: 2rem;
+}
+
+/* Structured Fact Table */
+.fact-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  margin-bottom: 2rem;
+  border: 1px solid var(--corp-border);
+}
+
+.fact-table th {
+  background: rgba(0, 0, 0, 0.25);
+  text-align: left;
+  padding: 0.75rem 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  color: var(--corp-blue);
+  width: 30%;
+  border-bottom: 1px solid var(--corp-border);
+}
+
+.fact-table td {
+  padding: 0.75rem 1.25rem;
+  color: var(--corp-text);
+  border-bottom: 1px solid var(--corp-border);
+  font-weight: 500;
+}
+
+.fact-table tr:last-child th,
+.fact-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Verified Milestones List */
+.audit-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.audit-item-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  color: var(--corp-text-muted);
+}
+
+.audit-check {
+  color: var(--corp-green);
+  font-weight: 700;
+  font-family: var(--font-mono);
+}
+
+/* Action Button */
+.btn-corp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--corp-blue);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.75rem 1.5rem;
+  border-radius: 2px;
+  text-decoration: none;
+  transition: opacity 0.15s;
+}
+
+.btn-corp:hover {
+  opacity: 0.9;
+}
+
+.btn-corp-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  color: var(--corp-text);
+  border: 1px solid var(--corp-border-strong);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.75rem 1.5rem;
+  border-radius: 2px;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.btn-corp-secondary:hover {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: var(--corp-text);
+}
+
+/* Governance / Truth Policy Box */
+.governance-statement {
+  border-left: 3px solid var(--corp-blue);
+  background: var(--corp-surface);
+  padding: 2.5rem;
+  border-radius: 0 2px 2px 0;
+}
+
+.gov-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+.gov-body {
+  font-size: 1rem;
+  color: var(--corp-text-muted);
+  line-height: 1.7;
+}
+
+.gov-body p {
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+.corp-footer {
+  padding: 3.5rem 0;
+  background: #050a17;
+  border-top: 1px solid var(--corp-border);
+  font-size: 12px;
+  color: var(--corp-text-dim);
+}
+
+.corp-footer-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.corp-footer-links {
+  display: flex;
+  gap: 1.5rem;
+  font-family: var(--font-mono);
+}
+
+.corp-footer-links a {
+  color: var(--corp-text-muted);
+  text-decoration: none;
+}
+
+.corp-footer-links a:hover {
+  color: var(--corp-blue);
+}
+
+@media (max-width: 768px) {
+  .gazette-h1 {
+    font-size: 2.1rem;
+  }
+  .corp-nav {
+    display: none;
+  }
+  .ledger-sheet-body {
+    padding: 1.5rem;
+  }
+}
